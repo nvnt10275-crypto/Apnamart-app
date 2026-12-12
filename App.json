@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "ApnaMart",
+    "slug": "apnamart-app",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.apnamart.app"
+    }
+  }
+}
