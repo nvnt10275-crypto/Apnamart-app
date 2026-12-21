@@ -1,8 +1,9 @@
 {
   "build": {
     "preview": {
-      "android": {
-        "buildType": "apk"
+    "node":22.11.0  
+      "android ":
+ { "buildTupe":"apk"
       }
     }
   }
