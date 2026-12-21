@@ -1,11 +1,11 @@
 {
   "expo": {
     "name": "indiamart",
-    "slug": "indiamart-app",
+    "slug": "indiamart",
     "version": "1.0.0",
     "android": {
       "package": "com.apnamart.app"
     },
-  }"extra": { "eas": { "projectId": "21985d34-359e-41da-adfb-92f0fafce7bf" } }
+  "extra": { "eas": { "projectId": "21985d34-359e-41da-adfb-92f0fafce7bf" } }
     
 }
